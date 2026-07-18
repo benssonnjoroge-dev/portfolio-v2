@@ -4,7 +4,6 @@ function showContact() {
 }
 button.onclick = showContact;
 let title = document.getElementById("title");
-title.innerHTML = "Future nurse & web developer!";
 title.style.color = "green";
 title.style.fontSize = "60px";
 
@@ -52,7 +51,7 @@ function changeBackground(color) {
 
 }
 
-changeBackground("orange");
+changeBackground("beige");
 function changeTitleColor(color) {
 
     let title = document.getElementById("title");
@@ -60,7 +59,7 @@ function changeTitleColor(color) {
     title.style.color = color;
 
 }
-changeTitleColor("gold");
+changeTitleColor("blue");
 let searchInput = document.getElementById("searchInput");
 
 let cards = document.querySelectorAll(".card");
@@ -85,3 +84,20 @@ searchInput.onkeyup = function () {
     });
 
 };
+let text = "Future Nurse & Web Developer!";
+let index = 0;
+let isTyping = true;
+
+let typing = setInterval(function () {
+
+    title.innerHTML = text.slice(0, index);
+
+    index++;
+
+    if (index > text.length) {
+
+        clearInterval(typing);
+
+    }
+
+}, 70);

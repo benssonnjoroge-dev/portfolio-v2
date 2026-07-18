@@ -1,7 +1,22 @@
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     background: linear-gradient(to right, #00c6ff, #0072ff);
     padding: 30px;
     font-family: 'poppins', sans-serif;
+}
+
+body.dark-mode {
+    background: linear-gradient(to right, #121212, #1f1f1f);
+    color: white;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode p {
+    color: white;
 }
 
 p {
@@ -13,6 +28,8 @@ h1 {
     color: darkblue;
     text-align: center;
     font-size: 45px;
+    min-height: 90px;
+    transform: translateY(-20px);
 }
 
 h2 {
@@ -86,10 +103,12 @@ nav a {
     justify-content: space-between;
     align-items: center;
     padding: 50px;
+
 }
 
 .hero-text {
-    width: 50%;
+    width: 100%;
+    transform: translateY(-30PX);
 }
 
 .hero-image img {
@@ -120,7 +139,7 @@ button:hover {
     }
 
     .hero-text {
-        width: 100%;
+        width: 50%;
     }
 
     .hero-image img {
@@ -130,8 +149,8 @@ button:hover {
 }
 
 .hero-image img {
-    width: 300px;
-    border-radius: 50%;
+    width: 200px;
+    border-radius: 10%;
     transition: 0.4s;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
 }
@@ -140,9 +159,8 @@ button:hover {
     transform: scale(1.08);
 }
 
-.dark-mode {
-    background: #121212;
-    color: white;
+.dark-mode .hero {
+    background-color: #121212;
 }
 
 .dark-mode .card {
